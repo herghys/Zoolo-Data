@@ -1,0 +1,774 @@
+{
+  "platform": "WebGL",
+  "generatedAtUtc": "2026-11-29T07:28:17Z",
+  "packs": [
+    {
+      "packIndex": 1,
+      "packLabel": "zoolo_pack_01",
+      "animals": [
+        {
+          "id": "Coyote",
+          "addressKey": "animal/Coyote",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Coyote",
+          "names": {
+            "en": "Coyote",
+            "id": "Koyote"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Cricket",
+          "addressKey": "animal/Cricket",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Cricket",
+          "names": {
+            "en": "Cricket",
+            "id": "Cricket"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Crocodile",
+          "addressKey": "animal/Crocodile",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Crocodile",
+          "names": {
+            "en": "Crocodile",
+            "id": "Buaya"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Crow",
+          "addressKey": "animal/Crow",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Crow",
+          "names": {
+            "en": "Crow",
+            "id": "Gagak"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Deer",
+          "addressKey": "animal/Deer",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Deer",
+          "names": {
+            "en": "Deer",
+            "id": "Rusa"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "packIndex": 2,
+      "packLabel": "zoolo_pack_02",
+      "animals": [
+        {
+          "id": "Dog",
+          "addressKey": "animal/Dog",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Dog",
+          "names": {
+            "en": "Dog",
+            "id": "Dog"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Dolphin",
+          "addressKey": "animal/Dolphin",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Dolphin",
+          "names": {
+            "en": "Dolphin",
+            "id": "Lumba-lumba"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Donkey",
+          "addressKey": "animal/Donkey",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Donkey",
+          "names": {
+            "en": "Donkey",
+            "id": "Donkey"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Duck",
+          "addressKey": "animal/Duck",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Duck",
+          "names": {
+            "en": "Duck",
+            "id": "Duck"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Eagle",
+          "addressKey": "animal/Eagle",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Eagle",
+          "names": {
+            "en": "Eagle",
+            "id": "Elang"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "packIndex": 3,
+      "packLabel": "zoolo_pack_03",
+      "animals": [
+        {
+          "id": "Elephant",
+          "addressKey": "animal/Elephant",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Elephant",
+          "names": {
+            "en": "Elephant",
+            "id": "Elephant"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Fox",
+          "addressKey": "animal/Fox",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Fox",
+          "names": {
+            "en": "Fox",
+            "id": "Rubah"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Frog",
+          "addressKey": "animal/Frog",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Frog",
+          "names": {
+            "en": "Frog",
+            "id": "Frog"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Gibbon",
+          "addressKey": "animal/Gibbon",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Gibbon",
+          "names": {
+            "en": "Gibbon",
+            "id": "Owa"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Goat",
+          "addressKey": "animal/Goat",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Goat",
+          "names": {
+            "en": "Goat",
+            "id": "Goat"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "packIndex": 4,
+      "packLabel": "zoolo_pack_04",
+      "animals": [
+        {
+          "id": "Goose",
+          "addressKey": "animal/Goose",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Goose",
+          "names": {
+            "en": "Goose",
+            "id": "Angsa"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "GuineaPig",
+          "addressKey": "animal/GuineaPig",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "GuineaPig",
+          "names": {
+            "en": "Guinea Pig",
+            "id": "Marmut"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Horse",
+          "addressKey": "animal/Horse",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Horse",
+          "names": {
+            "en": "Horse",
+            "id": "Horse"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Hyena",
+          "addressKey": "animal/Hyena",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Hyena",
+          "names": {
+            "en": "Hyena",
+            "id": "Hiena"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Lion",
+          "addressKey": "animal/Lion",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Lion",
+          "names": {
+            "en": "Lion",
+            "id": "Lion"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "packIndex": 5,
+      "packLabel": "zoolo_pack_05",
+      "animals": [
+        {
+          "id": "Cockatoo",
+          "addressKey": "animal/Cockatoo",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Cockatoo",
+          "names": {
+            "en": "Cockatoo",
+            "id": "Kakatua"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Monkey",
+          "addressKey": "animal/Monkey",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Monkey",
+          "names": {
+            "en": "Monkey",
+            "id": "Monkey"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Parrot",
+          "addressKey": "animal/Parrot",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Parrot",
+          "names": {
+            "en": "Parrot",
+            "id": "Burung Beo"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Peacock",
+          "addressKey": "animal/Peacock",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Peacock",
+          "names": {
+            "en": "Peacock",
+            "id": "Merak"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Penguin",
+          "addressKey": "animal/Penguin",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Penguin",
+          "names": {
+            "en": "Penguin",
+            "id": "Pinguin"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "packIndex": 6,
+      "packLabel": "zoolo_pack_06",
+      "animals": [
+        {
+          "id": "Buffalo",
+          "addressKey": "animal/Buffalo",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Buffalo",
+          "names": {
+            "en": "Buffalo",
+            "id": "Kerbau"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Pigeon",
+          "addressKey": "animal/Pigeon",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Pigeon",
+          "names": {
+            "en": "Pigeon",
+            "id": "Merpati"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Porcupine",
+          "addressKey": "animal/Porcupine",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Porcupine",
+          "names": {
+            "en": "Porcupine",
+            "id": "Landak"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Rooster",
+          "addressKey": "animal/Rooster",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Rooster",
+          "names": {
+            "en": "Rooster",
+            "id": "Ayam Jantan"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Seagull",
+          "addressKey": "animal/Seagull",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Seagull",
+          "names": {
+            "en": "Seagull",
+            "id": "Burung Camar"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "packIndex": 7,
+      "packLabel": "zoolo_pack_07",
+      "animals": [
+        {
+          "id": "Camel",
+          "addressKey": "animal/Camel",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Camel",
+          "names": {
+            "en": "Camel",
+            "id": "Unta"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Seal",
+          "addressKey": "animal/Seal",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Seal",
+          "names": {
+            "en": "Seal",
+            "id": "Anjing Laut"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Snake",
+          "addressKey": "animal/Snake",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Snake",
+          "names": {
+            "en": "Snake",
+            "id": "Ular"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Squirrel",
+          "addressKey": "animal/Squirrel",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Squirrel",
+          "names": {
+            "en": "Squirrel",
+            "id": "Tupai"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Tiger",
+          "addressKey": "animal/Tiger",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Tiger",
+          "names": {
+            "en": "Tiger",
+            "id": "Harimau"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "packIndex": 8,
+      "packLabel": "zoolo_pack_08",
+      "animals": [
+        {
+          "id": "Bee",
+          "addressKey": "animal/Bee",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Bee",
+          "names": {
+            "en": "Bee",
+            "id": "Bee"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Turkey",
+          "addressKey": "animal/Turkey",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Turkey",
+          "names": {
+            "en": "Turkey",
+            "id": "Kalkun"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Whale",
+          "addressKey": "animal/Whale",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Whale",
+          "names": {
+            "en": "Whale",
+            "id": "Paus"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Woodpecker",
+          "addressKey": "animal/Woodpecker",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Woodpecker",
+          "names": {
+            "en": "Woodpecker",
+            "id": "Woodpecker"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        },
+        {
+          "id": "Zebra",
+          "addressKey": "animal/Zebra",
+          "localizationTable": "Animal_Name_Localization",
+          "nameKey": "Zebra",
+          "names": {
+            "en": "Zebra",
+            "id": "Zebra"
+          },
+          "volume": 1.0,
+          "pitch": 1.0,
+          "outline": {
+            "enabled": true,
+            "color": "#4A3B36",
+            "thickness": 7.0,
+            "softness": 0.2
+          }
+        }
+      ]
+    }
+  ]
+}
