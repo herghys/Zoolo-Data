@@ -3,3 +3,4 @@ Thumbs.db
 *.tmp
 *.part
 .htaccess
+r2-cors.json
